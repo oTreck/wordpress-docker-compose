@@ -1,4 +1,10 @@
-<?php
-declare(strict_types=1);
 
-$cfg['LoginCookieValidity'] = 3600 * 8;
+<?php
+
+$cfg['Servers'][$i]['auth_type'] = 'cookie';
+
+$cfg['UploadDir'] = '';
+$cfg['SaveDir'] = '';
+
+$cfg['ExecTimeLimit'] = 600;
+$cfg['MaxRows'] = 50;

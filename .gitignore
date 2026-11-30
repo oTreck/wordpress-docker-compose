@@ -1,1 +1,42 @@
+
+# Environment
 .env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Database and backups
+/wp-data/*
+!/wp-data/.gitkeep
+
+*.sql
+*.sql.gz
+*.log
+
+# Dependencies
+node_modules/
+vendor/
+
+# WordPress Core
+/wp-app/*
+!/wp-app/wp-content/
+
+/wp-app/wp-content/*
+!/wp-app/wp-content/themes/
+!/wp-app/wp-content/plugins/
+
+# Custom Theme
+/wp-app/wp-content/themes/*
+!/wp-app/wp-content/themes/apcept/
+
+# Custom Plugin
+/wp-app/wp-content/plugins/*
+!/wp-app/wp-content/plugins/apcept-core/
+
+# WordPress generated files
+**/debug.log
+**/.cache/
